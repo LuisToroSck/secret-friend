@@ -1,7 +1,9 @@
+// vite.config.js
 import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
 
-// https://vite.dev/config/
 export default defineConfig({
-  plugins: [vue()],
+  // sustituye 'nombre-del-repo' por el repo real
+  base: '/secret-friend/',
+  plugins: [vue()]
 })

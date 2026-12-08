@@ -7,13 +7,11 @@ import participants from '../data/participants'
     <div class="grid">
       <article v-for="p in participants" :key="p.id" class="card">
         <div class="card-top">
-          <img :src="p.avatar" :alt="p.name" class="avatar" />
           <div class="name">{{ p.name }}</div>
         </div>
         <ul class="wishes">
           <li v-for="(w, i) in p.wishes" :key="i">🎁 {{ w }}</li>
         </ul>
-        <div class="footer">No se puede identificar al donante — ¡sorpresa!</div>
       </article>
     </div>
   </section>

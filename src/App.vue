@@ -1,20 +1,30 @@
 <script setup>
 import WishlistGrid from './components/WishlistGrid.vue'
+import MusicPlayer from './components/MusicPlayer.vue'
+import Decorations from './components/Decorations.vue'
+import WhatsAppButton from './components/WhatsAppButton.vue'
 </script>
 
 <template>
   <div class="app-wrap">
     <header class="hero">
       <div class="hero-inner">
-        <h1>Amigo Secreto — Deseos</h1>
-        <p class="lead">Aquí están los deseos de los participantes. No se permite registrar — solo mostrar.</p>
+        <h1>Amigo Secreto Monte Jr. 2025</h1>
+        <p class="lead">Aquí están los deseos de los participantes.</p>
+        <p class="lead">Si quieres agregar un deseo, contacta al whatsapp.</p>
       </div>
     </header>
+
+    <Decorations />
+    <MusicPlayer />
 
     <main>
       <WishlistGrid />
     </main>
 
+    <WhatsAppButton />
+
+    <footer class="footer">Pronto se anunciará el día de la entrega de los regalos.</footer>
     <footer class="footer">Organiza una entrega bonita — ¡Felices fiestas!</footer>
   </div>
 </template>

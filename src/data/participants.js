@@ -1,83 +1,106 @@
 const participants = [
   {
     id: 1,
-    name: 'Ana',
+    name: 'Bayron',
     avatar: 'https://i.pravatar.cc/150?img=47',
     wishes: [
-      'Bufanda cálida de lana',
-      'Libro: novela contemporánea',
-      'Set de tazas para café',
-      'Agenda 2026 con buen diseño'
+        'Cosas de anime (HunterXHunter)',
+        'Cosas de Colo-Colo',
+        'Cosas de futbol',
+        'Polera negra (M)',
     ]
   },
   {
     id: 2,
-    name: 'Beto',
+    name: 'Chelo',
     avatar: 'https://i.pravatar.cc/150?img=12',
     wishes: [
-      'Auriculares bluetooth',
-      'Cargador portátil (powerbank)',
-      'Kit para barbacoa'
+      'Audifonos',
+      'Cosas de Colo-Colo',
+      'Shorts (40)',
+      'Fifa Points',
+      'Boxers (M)',
+      'Toalla'
     ]
   },
   {
     id: 3,
-    name: 'Carla',
+    name: 'Lennis',
     avatar: 'https://i.pravatar.cc/150?img=5',
     wishes: [
-      'Velas aromáticas',
-      'Planta de interior',
-      'Juego de té'
+        'Cosas de Colo-Colo',
+        'Cosas del Real Madrid',
+        'Boxers (L)',
+        'Traje de baño (M)',
+        'Poleras',
+        'Chalas',
+        'Gorros'
     ]
   },
   {
     id: 4,
-    name: 'Diego',
+    name: 'Lucho',
     avatar: 'https://i.pravatar.cc/150?img=30',
     wishes: [
-      'Juego de mesa para 2-4 jugadores',
-      'Calcetines divertidos',
-      'Tarjeta regalo tienda de música'
+        'Cosas de anime',
+        'Cosas de F1',
+        'Polera negra (M)',
+        'Shorts (M)',
+        'Calcetas',
+        'Boxers (M)',
     ]
   },
   {
     id: 5,
-    name: 'Elena',
+    name: 'Martín',
     avatar: 'https://i.pravatar.cc/150?img=24',
     wishes: [
-      'Bufanda de colores',
-      'Set de maquillaje natural',
-      'Libro de recetas fáciles'
+      'Cosas de Colo-Colo',
+      'Shorts (L)',
+      'Completo XL',
+      'Boxers (L)',
+      'Polera Negra (XL)'
     ]
   },
   {
     id: 6,
-    name: 'Fernando',
+    name: 'Pablo',
     avatar: 'https://i.pravatar.cc/150?img=11',
     wishes: [
-      'Gorra clásica',
-      'Cartera compacta',
-      'Suscripción streaming 3 meses'
+        'Cosas de zapatillas',
+        'Traje de baño (XL)',
+        'Pavos de fortnite',
     ]
   },
   {
     id: 7,
-    name: 'Gabriela',
+    name: 'Pape',
     avatar: 'https://i.pravatar.cc/150?img=32',
     wishes: [
-      'Set de papelería bonita',
-      'Bolso tipo tote',
-      'Auriculares in-ear'
+      'Cosas de Colo-Colo',
+      'Cosas de la NBA',
+      'Calcetas',
+      'Ropa blanca/negra (XL)',
+      'NBA Points'
     ]
   },
   {
     id: 8,
-    name: 'Hugo',
+    name: 'Sergio',
     avatar: 'https://i.pravatar.cc/150?img=7',
     wishes: [
-      'Libro de ciencia ficción',
-      'Taza térmica para oficina',
-      'Llavero inteligente'
+      'Cosas de Colo-Colo',
+      'Tarjeta PSN (en dolares)',
+      'Shorts (M)',
+      'Polera negra (S)',
+    ]
+  },
+  {
+    id: 9,
+    name: 'Tomi',
+    avatar: 'https://i.pravatar.cc/150?img=7',
+    wishes: [
+      'Cosas de Colo-Colo',
     ]
   }
 ]

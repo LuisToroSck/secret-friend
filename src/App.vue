@@ -9,7 +9,7 @@ import WhatsAppButton from './components/WhatsAppButton.vue'
   <div class="app-wrap">
     <header class="hero">
       <div class="hero-inner">
-        <h1>Amigo Secreto Monte Jr. 2025</h1>
+        <h1>Amigo Secreto Monte Jr. 2026</h1>
         <p class="lead">Aquí están los deseos de los participantes.</p>
         <p class="lead">Si quieres agregar un deseo, contacta al whatsapp.</p>
       </div>

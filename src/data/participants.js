@@ -39,7 +39,7 @@ const participants = [
   },
   {
     id: 4,
-    name: 'Lucho',
+    name: 'Lucho (Actualizado 2026)',
     avatar: 'https://i.pravatar.cc/150?img=30',
     wishes: [
         'Cosas de anime',
@@ -48,6 +48,7 @@ const participants = [
         'Shorts (M)',
         'Calcetas',
         'Boxers (M)',
+        'Mangas de anime',
     ]
   },
   {
@@ -64,12 +65,12 @@ const participants = [
   },
   {
     id: 6,
-    name: 'Pablo',
+    name: 'Pablo (Actualizado 2026)',
     avatar: 'https://i.pravatar.cc/150?img=11',
     wishes: [
-        'Cosas de zapatillas',
-        'Traje de baño (XL)',
-        'Pavos de fortnite',
+        'Polera talla (XL)',
+        'Boxers (XL)',
+        'Cera para el pelo (MATE)',
     ]
   },
   {
@@ -86,21 +87,23 @@ const participants = [
   },
   {
     id: 8,
-    name: 'Sergio',
+    name: 'Sergio (Actualizado 2026)',
     avatar: 'https://i.pravatar.cc/150?img=7',
     wishes: [
       'Cosas de Colo-Colo',
-      'Tarjeta PSN (en dolares)',
-      'Shorts (M)',
+      'Gorro (cualquiera menos azul)',
       'Polera negra (S)',
     ]
   },
   {
     id: 9,
-    name: 'Tomi',
+    name: 'Tomi (Actualizado 2026)',
     avatar: 'https://i.pravatar.cc/150?img=7',
     wishes: [
       'Cosas de Colo-Colo',
+      'Boxer(L)',
+      'Juego de mesa',
+      'Cosas de futbol',
     ]
   }
 ]

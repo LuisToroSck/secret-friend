@@ -12,29 +12,28 @@ const participants = [
   },
   {
     id: 2,
-    name: 'Chelo',
+    name: 'Chelo (Actualizado 2026)',
     avatar: 'https://i.pravatar.cc/150?img=12',
     wishes: [
-      'Audifonos',
-      'Cosas de Colo-Colo',
-      'Shorts (40)',
-      'Fifa Points',
-      'Boxers (M)',
-      'Toalla'
+      'Lentes de sol',
+      'Poleras lisas',
+      'Furby',
+      'GTA VI',
+      'Calcetas antideslizantes'
     ]
   },
   {
     id: 3,
-    name: 'Lennis',
+    name: 'Lennis (Actualizado 2026)',
     avatar: 'https://i.pravatar.cc/150?img=5',
     wishes: [
         'Cosas de Colo-Colo',
         'Cosas del Real Madrid',
         'Boxers (L)',
-        'Traje de baño (M)',
         'Poleras',
         'Chalas',
-        'Gorros'
+        'Gorros',
+        'Short para el gym (L)',
     ]
   },
   {

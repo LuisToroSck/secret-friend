@@ -1,13 +1,13 @@
 const participants = [
   {
     id: 1,
-    name: 'Bayron',
+    name: 'Bayron (Actualizado 2026)',
     avatar: 'https://i.pravatar.cc/150?img=47',
     wishes: [
-        'Cosas de anime (HunterXHunter)',
+        'Cosas de la WWE',
         'Cosas de Colo-Colo',
         'Cosas de futbol',
-        'Polera negra (M)',
+        'Camiseta negra (L)',
     ]
   },
   {
@@ -42,7 +42,6 @@ const participants = [
     avatar: 'https://i.pravatar.cc/150?img=30',
     wishes: [
         'Cosas de anime',
-        'Cosas de F1',
         'Polera negra (M)',
         'Shorts (M)',
         'Calcetas',
@@ -52,7 +51,7 @@ const participants = [
   },
   {
     id: 5,
-    name: 'Martín',
+    name: 'Martín (Actualizado 2026)',
     avatar: 'https://i.pravatar.cc/150?img=24',
     wishes: [
       'Cosas de Colo-Colo',

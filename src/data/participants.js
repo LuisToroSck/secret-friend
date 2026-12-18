@@ -19,7 +19,7 @@ const participants = [
       'Poleras lisas',
       'Furby',
       'GTA VI',
-      'Calcetas antideslizantes'
+      'Boxer (M)'
     ]
   },
   {
@@ -80,7 +80,8 @@ const participants = [
       'Cosas de la NBA',
       'Calcetas',
       'Ropa blanca/negra (XL)',
-      'NBA Points'
+      'Calcetas',
+      'Short (L)'
     ]
   },
   {

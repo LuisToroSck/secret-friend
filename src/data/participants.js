@@ -73,7 +73,7 @@ const participants = [
   },
   {
     id: 7,
-    name: 'Pape',
+    name: 'Pape (Actualizado 2026)',
     avatar: 'https://i.pravatar.cc/150?img=32',
     wishes: [
       'Cosas de Colo-Colo',
